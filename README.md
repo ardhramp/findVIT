@@ -1,0 +1,2 @@
+# findVIT
+MAMP PHP project
